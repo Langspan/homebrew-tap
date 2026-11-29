@@ -8,10 +8,15 @@ brew install langspan/tap/langspan
 langspan --version
 ```
 
+Then run `langspan setup`. If Homebrew refuses to load the formula from an
+untrusted tap, run `brew trust --formula langspan/tap/langspan` and install
+again.
+
 `brew upgrade langspan` installs the newest release. Then run
-`langspan setup` again, as the
-[install guide](https://github.com/Langspan/LangSpan.dev/blob/main/docs/install.md)
-says.
+`langspan doctor`: it names a coordinator still running the earlier build and
+the command that restarts it. The
+[install guide](https://github.com/Langspan/LangSpan.dev/blob/main/docs/install.md#use-homebrew)
+has the rest.
 
 The formula installs the prebuilt archive from the matching
 [GitHub release](https://github.com/Langspan/LangSpan.dev/releases) and
