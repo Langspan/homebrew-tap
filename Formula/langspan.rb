@@ -7,23 +7,23 @@ class Langspan < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.30.0/langspan-v0.30.0-aarch64-apple-darwin.tar.gz"
-      sha256 "06f03f82e18aef5f5d245e0512e792afa1a77bbedb0c44b84c9e6d995d0cda46"
+      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.31.0/langspan-v0.31.0-aarch64-apple-darwin.tar.gz"
+      sha256 "43a36a00604b244858e7bced636364292b6ced28f45c2ebf29bf8307b389dccd"
     end
     on_intel do
-      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.30.0/langspan-v0.30.0-x86_64-apple-darwin.tar.gz"
-      sha256 "a541ee230d43533cf9820bede792d99d7cc7cee17ccdc77b5aaa60757cd7c5e3"
+      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.31.0/langspan-v0.31.0-x86_64-apple-darwin.tar.gz"
+      sha256 "f74eb942c3af49d6d4c32bf9cd9b4fe704c643964611612877cb8302fc3cac44"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.30.0/langspan-v0.30.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "8d018d96199f09cff491cc22114e31f89faf5e229876956476b046820685bd9b"
+      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.31.0/langspan-v0.31.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "64b7206fd0acfe010176a3461d4cb7e02d5ca85d32251eebecd92da18f48f07f"
     end
     on_intel do
-      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.30.0/langspan-v0.30.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "3e470998bf503bd2376ead35132aecbde4fc516ff1c1f98a3d54f1934fd85bf6"
+      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.31.0/langspan-v0.31.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "e3765b77ec4d93c9fd3fdf24d9569322a977e85e6fc51c683a2c48456eaa3a5c"
     end
   end
 
