@@ -1,7 +1,8 @@
 # LangSpan Homebrew tap
 
-Installs [LangSpan](https://github.com/Langspan/LangSpan.dev), the `langspan`
-CLI, on macOS (Apple silicon and Intel) and Linux (arm64 and x86_64).
+Install [LangSpan](https://github.com/Langspan/LangSpan.dev), the shipping layer for AI coding agents. LangSpan coordinates edits and checks combined changes before landing, using your existing Git and CI workflow.
+
+This tap installs the `langspan` CLI on macOS (Apple silicon and Intel) and Linux (arm64 and x86_64).
 
 ```sh
 brew install langspan/tap/langspan
