@@ -7,23 +7,23 @@ class Langspan < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.70.0/langspan-v0.70.0-aarch64-apple-darwin.tar.gz"
-      sha256 "14185bc84d096bb7fe7562384d5f8c3ed2645755a4772d48088c455831941ebb"
+      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.71.0/langspan-v0.71.0-aarch64-apple-darwin.tar.gz"
+      sha256 "8001459f0831226eaa028f0ef03da2653658509980f570091eb3945066666b53"
     end
     on_intel do
-      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.70.0/langspan-v0.70.0-x86_64-apple-darwin.tar.gz"
-      sha256 "2053106c6f6638d35002ce97f0465245367cd634ed744612b3a4ac170af6c497"
+      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.71.0/langspan-v0.71.0-x86_64-apple-darwin.tar.gz"
+      sha256 "424b7c119b89504a4f930a7245a007e67f72d3e9a9c021e2df749b8d621a7f62"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.70.0/langspan-v0.70.0-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "e68c7727fcf10c69eed6a81acf3118bbd5f4e579da51ef3089b9a6dae8efb154"
+      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.71.0/langspan-v0.71.0-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "e8ba4ceb0f439c9bd01c622c9082624394c088b256be6888fb8eb116bbbb342d"
     end
     on_intel do
-      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.70.0/langspan-v0.70.0-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "7b12e2eea08371e5bd888810da1e9e32ce88f104cdb6ad80d393d43f0a9c0445"
+      url "https://github.com/Langspan/LangSpan.dev/releases/download/v0.71.0/langspan-v0.71.0-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "36d0dad5a85f9f6b59db104a610d9e0ab7ed16bdbb724fe9ee832db773e9eb31"
     end
   end
 
@@ -32,7 +32,7 @@ class Langspan < Formula
   end
 
   def caveats
-    "To connect your coding agents, run: langspan"
+    "To connect your coding agents, run: langspan setup"
   end
 
   test do
