@@ -1,6 +1,8 @@
 # LangSpan Homebrew tap
 
-Install [LangSpan](https://github.com/Langspan/LangSpan.dev), the shipping layer for AI coding agents. LangSpan coordinates edits and checks combined changes before landing, using your existing Git and CI workflow.
+**Keep your AI coding tools. Get them working together.**
+
+[LangSpan](https://github.com/Langspan/LangSpan.dev) tells your coding agents what the others are changing, and puts finished work on your main branch once it passes your tests. It works with Claude Code, Codex, Grok Build and Antigravity.
 
 This tap installs the `langspan` CLI on macOS (Apple silicon and Intel) and Linux (arm64 and x86_64).
 
